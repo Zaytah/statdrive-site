@@ -14,7 +14,7 @@ Stats update every morning. There are NO live scores.
 
 This repo only holds the published site, on the `gh-pages` branch. The source code is private.
 
-Vibecoded this project one weekend off a cart and caffeine so I can look at some stats in a different way for betting purposes. Wanted a personal alternative to https://www.statmuse.com but might be buggy. I'd recommend https://www.statmuse.com if you want something built in a better way.
+Vibecoded this project one weekend off a cart and caffeine so I can look at some stats in a different way for betting purposes. Wanted a personal alternative to [statmuse](https://www.statmuse.com) but might be buggy. I'd recommend [statmuse](https://www.statmuse.com) if you want something built in a better way.
 
 ## Data
 
