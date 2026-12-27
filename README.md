@@ -1,6 +1,6 @@
 # Statdrive
 
-NFL player and team stats, with the option to leave out individual games that skew an average.
+NFL player and team stats side project.
 
 **[Open Statdrive](https://zaytah.github.io/statdrive-site/)**
 
@@ -8,11 +8,13 @@ NFL player and team stats, with the option to leave out individual games that sk
 - Compare what each offense gains and each defense allows, by position, with league ranks.
 - See every team's schedule and roster, and the week's top performers.
 
-Stats update every morning. There are no live scores.
+Stats update every morning. There are NO live scores.
 
 ## About this repo
 
 This repo only holds the published site, on the `gh-pages` branch. The source code is private.
+
+Vibecoded this project one weekend off a cart and caffeine so I can look at some stats in a different way for betting purposes. Wanted a personal alternative to https://www.statmuse.com but might be buggy. I'd recommend https://www.statmuse.com if you want something built in a better way.
 
 ## Data
 
