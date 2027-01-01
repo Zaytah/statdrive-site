@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/statdrive-site/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Statdrive</title>
+    <script>
+      // Set the theme before anything draws, so dark mode never flashes white.
+      // Until the switch is used, follow the device's setting.
+      let theme = null
+      try {
+        theme = localStorage.getItem('theme')
+      } catch {}
+      const prefersDark = matchMedia('(prefers-color-scheme: dark)').matches
+      if (theme ? theme === 'dark' : prefersDark) {
+        document.documentElement.classList.add('dark')
+      }
+    </script>
+    <script type="module" crossorigin src="/statdrive-site/assets/index-DeVjg0k0.js"></script>
+    <link rel="stylesheet" crossorigin href="/statdrive-site/assets/index-BCzcbsWd.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
